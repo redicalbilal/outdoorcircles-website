@@ -19,7 +19,7 @@ window.VIDEOS = [
     title: "Tea Break After a 10 km Mountain Hike",
     place: "Hilton Winter Fall, Ontario",
     month: "December 2026",
-    cats: ["Hike", "Cook"],
+    cats: ["Cook"],
     about: "Ten kilometres of trail, then a pot of hot tea poured beside the falls while the woods go quiet for winter.",
     thumb: "assets/thumb_teabreak.jpg"
   },
@@ -28,7 +28,7 @@ window.VIDEOS = [
     title: "Sunrise After the Rain",
     place: "Hilton Falls, Ontario",
     month: "December 2026",
-    cats: ["Hike", "Explore"],
+    cats: ["Hike"],
     about: "It rained all Saturday morning. Then the clouds broke and the sun came pouring through the bare trees onto a trail of fallen leaves.",
     thumb: "assets/thumb_hiltonfalls.jpg"
   },
@@ -40,5 +40,29 @@ window.VIDEOS = [
     cats: ["Explore"],
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
+  },
+  {
+    youtube: "https://youtube.com/shorts/puQ7pSSnv8I",
+    title: "Hiking on a Rainy Morning",
+    place: "Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "A quick walk through the woods while the rain comes down."
+  },
+  {
+    youtube: "https://youtube.com/shorts/RkC1w-6ZqVU",
+    title: "Fall Leaves on the Trail",
+    place: "Ontario",
+    month: "November 29, 2026",
+    cats: ["Hike"],
+    about: "A late-November trail covered in fallen leaves."
+  },
+  {
+    youtube: "https://youtube.com/shorts/pINi0UeXXmA",
+    title: "Area 8 Lake at Kelso",
+    place: "Kelso Conservation Area, Milton",
+    month: "YouTube Short",
+    cats: ["Explore"],
+    about: "Grey skies, calm water, clear head."
   }
 ];
