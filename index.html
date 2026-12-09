@@ -47,9 +47,15 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;margin-right:auto}
 .brand img{width:44px;height:44px;border-radius:50%}
 .nav a.l{text-decoration:none;font-weight:500;padding:10px 4px}
-.nav a.l:hover{color:var(--orange)}
+.nav a.l:hover,.nav a.l[aria-current=true]{color:var(--orange)}
+.cats{display:flex;gap:18px}
+.cats a.l{font-weight:600}
+.tags a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;background:rgba(16,38,28,.7);text-decoration:none;min-height:34px}
+.tags a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--orange)}
+.tags a:hover{background:rgba(16,38,28,.95)}
+.catnote{color:var(--soft);margin:8px 0 0;max-width:60ch}
 .nav .btn{min-height:42px;padding:0 16px;font-size:15px}
-@media(max-width:720px){.nav a.l{display:none}.brand span{font-size:17px}}
+@media(max-width:720px){.nav{flex-wrap:wrap;row-gap:4px}.nav>a.l{display:none}.brand span{font-size:17px}.cats{order:9;width:100%;justify-content:space-between;gap:4px}.cats a.l{padding:8px 4px}.nav{gap:10px}.nav .btn{padding:0 12px;font-size:14px;min-height:40px}.brand span{font-size:16px}html{scroll-padding-top:112px}}
 
 /* hero */
 .hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:var(--cream);
@@ -98,8 +104,9 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 .about img{width:clamp(150px,20vw,240px);border-radius:50%}
 .about p{max-width:62ch;color:#dcd5c2}
 .pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px;max-width:620px}
-.pillars div{border:1.5px solid #2f5440;border-radius:14px;padding:12px;text-align:center;font-weight:600}
-.pillars div small{display:block;font-weight:400;color:#b8c3b0;font-size:13px}
+.pillars a{border:1.5px solid #2f5440;border-radius:14px;padding:12px;text-align:center;font-weight:600;text-decoration:none}
+.pillars a:hover{border-color:var(--orange)}
+.pillars a small{display:block;font-weight:400;color:#b8c3b0;font-size:13px}
 @media(max-width:640px){.about .wrap{grid-template-columns:1fr;justify-items:start}.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* follow */
@@ -131,7 +138,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <header>
  <nav class="nav" aria-label="Main">
   <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Outdoor Circles</span></a>
-  <a class="l" href="#videos">Videos</a>
+  <div class="cats" aria-label="Video categories"><a class="l" href="#hike">Hike</a><a class="l" href="#camp">Camp</a><a class="l" href="#cook">Cook</a><a class="l" href="#explore">Explore</a></div>
   <a class="l" href="#about">About</a>
   <a class="l" href="#follow">Follow</a>
   <a class="btn yt" href="https://www.youtube.com/@outdoorcircles?sub_confirmation=1" target="_blank" rel="noopener"><svg><use href="#i-youtube"/></svg>Subscribe</a>
@@ -142,7 +149,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <section class="hero">
   <div class="wrap">
    <div>
-    <div class="tags"><span>Hike</span><span>Camp</span><span>Cook</span><span>Explore</span></div>
+    <div class="tags"><a href="#hike">Hike</a><a href="#camp">Camp</a><a href="#cook">Cook</a><a href="#explore">Explore</a></div>
     <h1>Trails, waterfalls and a hot cup of tea in the woods.</h1>
     <p>Outdoor Circles is a hiking channel from Ontario, Canada. Come along for sunrise walks, salmon runs, frozen falls and slow trail-side tea breaks.</p>
     <div class="cta">
@@ -164,7 +171,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <section class="band" id="videos" style="padding-top:0">
   <div class="wrap">
    <div class="vhead">
-    <h2>All videos</h2>
+    <div><h2 id="vtitle">All videos</h2><p class="catnote" id="vnote">Every Outdoor Circles video, newest first.</p></div>
     <div class="chips" id="chips" role="group" aria-label="Filter videos"></div>
    </div>
    <div class="grid" id="grid"></div>
@@ -178,10 +185,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <h2>About Outdoor Circles</h2>
     <p>Outdoor Circles is about getting outside and slowing down. Each video follows a real trail in Ontario: the walk in, what we find along the way, and usually a hot drink or a simple meal cooked outdoors before heading home. No rush, no shouting, just the trail.</p>
     <div class="pillars">
-     <div>Hike<small>Trails and loops</small></div>
-     <div>Camp<small>Nights outside</small></div>
-     <div>Cook<small>Trail tea and food</small></div>
-     <div>Explore<small>Falls and wildlife</small></div>
+     <a href="#hike">Hike<small>Trails and loops</small></a>
+     <a href="#camp">Camp<small>Nights outside</small></a>
+     <a href="#cook">Cook<small>Trail tea and food</small></a>
+     <a href="#explore">Explore<small>Falls and wildlife</small></a>
     </div>
    </div>
   </div>
@@ -216,7 +223,8 @@ const canEmbed=/outdoorcircles\.com$|github\.io$|pages\.dev$|netlify\.app$|^loca
 const thumb=v=>v.thumb||(ytId(v.youtube)?`https://i.ytimg.com/vi/${ytId(v.youtube)}/hqdefault.jpg`:'assets/hero.jpg');
 const href=v=>v.youtube||CHANNEL;
 const playBtn=(v,i)=>`<a class="play" href="${esc(href(v))}" target="_blank" rel="noopener" data-i="${i}" aria-label="Play ${esc(v.title)}"><i></i></a>`;
-const meta=v=>`<div class="meta"><b>${esc(v.type)}</b><span>${esc(v.place)}</span><span>${esc(v.month)}</span></div>`;
+const catsOf=v=>Array.isArray(v.cats)?v.cats:(v.type?[v.type]:[]);
+const meta=v=>`<div class="meta"><b>${esc(catsOf(v).join(' · '))}</b><span>${esc(v.place)}</span><span>${esc(v.month)}</span></div>`;
 
 const L=V[0];
 document.getElementById('latestBox').innerHTML=L?`
@@ -225,20 +233,32 @@ document.getElementById('latestBox').innerHTML=L?`
  <a class="btn yt" href="${esc(href(L))}" target="_blank" rel="noopener"><svg><use href="#i-youtube"/></svg>Watch on YouTube</a></div>`
  :'<p class="empty">New videos are on the way.</p>';
 
-const types=['All',...new Set(V.map(v=>v.type).filter(Boolean))];
+const types=['All','Hike','Camp','Cook','Explore'];
+const NOTE={All:'Every Outdoor Circles video, newest first.',Hike:'Trail walks and loops, from sunny autumn paths to winter falls.',Camp:'Nights out under the trees. Camping videos are on the way.',Cook:'Trail tea, snacks and simple meals made outdoors.',Explore:'Waterfalls, rivers, wildlife and the things we find along the way.'};
 let cur='All';
 const chips=document.getElementById('chips');
 const grid=document.getElementById('grid');
 function render(){
  chips.innerHTML=types.map(t=>`<button type="button" aria-pressed="${t===cur}" data-t="${esc(t)}">${esc(t)}</button>`).join('');
- const list=V.map((v,i)=>[v,i]).filter(([v])=>cur==='All'||v.type===cur);
+ const list=V.map((v,i)=>[v,i]).filter(([v])=>cur==='All'||catsOf(v).includes(cur));
+ document.getElementById('vtitle').textContent=cur==='All'?'All videos':cur+' videos';
+ document.getElementById('vnote').textContent=NOTE[cur]||'';
+ document.querySelectorAll('.cats a').forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+cur.toLowerCase())));
  grid.innerHTML=list.length?list.map(([v,i])=>`<article class="card">
   <div class="player"><img src="${esc(thumb(v))}" alt="" loading="lazy">${playBtn(v,i)}</div>
   <div class="txt">${meta(v)}<h3>${esc(v.title)}</h3><p>${esc(v.about)}</p></div></article>`).join('')
-  :'<p class="empty">No videos in this group yet.</p>';
+  :`<p class="empty">No ${esc(cur)} videos yet. New ones are on the way, so subscribe to catch them first.</p>`;
 }
-chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.t;render()}});
-render();
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.t;render();
+ try{history.replaceState(null,'',cur==='All'?'#videos':'#'+cur.toLowerCase())}catch(_){}});
+function fromHash(scroll){
+ const k=location.hash.slice(1).toLowerCase();
+ const t=types.find(x=>x.toLowerCase()===k&&x!=='All');
+ if(t){cur=t;render();if(scroll)document.getElementById('videos').scrollIntoView()}
+}
+render();fromHash(true);
+addEventListener('hashchange',()=>fromHash(true));
+document.addEventListener('click',e=>{const l=e.target.closest('a[href^="#"]');if(l&&l.getAttribute('href')===location.hash)fromHash(true)});
 
 const modal=document.getElementById('modal'),mp=document.getElementById('mplayer');
 document.addEventListener('click',e=>{

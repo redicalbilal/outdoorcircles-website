@@ -8,7 +8,8 @@
 //    3. Change the link, title, place, month and a line about it.
 //  The first video in the list shows as "Latest video" on the home page.
 //
-//  "type" can be: Hike, Waterfall, Wildlife or Trail cooking
+//  "cats" lists the menus the video shows under: "Hike", "Camp", "Cook", "Explore"
+//  A video can be in more than one, for example cats: ["Hike", "Cook"]
 //  "thumb" is optional. Leave it out and the YouTube thumbnail is used.
 // =====================================================================
 
@@ -18,7 +19,7 @@ window.VIDEOS = [
     title: "Tea Break After a 10 km Mountain Hike",
     place: "Hilton Winter Fall, Ontario",
     month: "December 2026",
-    type: "Trail cooking",
+    cats: ["Hike", "Cook"],
     about: "Ten kilometres of trail, then a pot of hot tea poured beside the falls while the woods go quiet for winter.",
     thumb: "assets/thumb_teabreak.jpg"
   },
@@ -27,7 +28,7 @@ window.VIDEOS = [
     title: "Sunrise After the Rain",
     place: "Hilton Falls, Ontario",
     month: "December 2026",
-    type: "Hike",
+    cats: ["Hike", "Explore"],
     about: "It rained all Saturday morning. Then the clouds broke and the sun came pouring through the bare trees onto a trail of fallen leaves.",
     thumb: "assets/thumb_hiltonfalls.jpg"
   },
@@ -36,7 +37,7 @@ window.VIDEOS = [
     title: "Salmon Run at the Dam",
     place: "Ontario",
     month: "December 2026",
-    type: "Wildlife",
+    cats: ["Explore"],
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
   }
