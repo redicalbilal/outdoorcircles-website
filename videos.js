@@ -23,10 +23,10 @@ window.VIDEOS = [
     thumb: "assets/thumb_teabreak.jpg"
   },
   {
-    youtube: "",   // add the YouTube link here
+    youtube: "https://youtu.be/U58R5Os_nls",
     title: "Salmon Run at the Dam",
     place: "Ontario",
-    month: "Autumn 2026",
+    month: "December 2026",
     type: "Wildlife",
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
