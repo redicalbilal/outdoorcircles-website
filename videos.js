@@ -23,6 +23,15 @@ window.VIDEOS = [
     thumb: "assets/thumb_teabreak.jpg"
   },
   {
+    youtube: "https://youtu.be/Njm3fGXS8rE",
+    title: "Sunrise After the Rain",
+    place: "Hilton Falls, Ontario",
+    month: "December 2026",
+    type: "Hike",
+    about: "It rained all Saturday morning. Then the clouds broke and the sun came pouring through the bare trees onto a trail of fallen leaves.",
+    thumb: "assets/thumb_hiltonfalls.jpg"
+  },
+  {
     youtube: "https://youtu.be/U58R5Os_nls",
     title: "Salmon Run at the Dam",
     place: "Ontario",
@@ -30,14 +39,5 @@ window.VIDEOS = [
     type: "Wildlife",
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
-  },
-  {
-    youtube: "",   // add the YouTube link here
-    title: "Sunrise on the Hilton Falls Trail",
-    place: "Hilton Falls, Ontario",
-    month: "Autumn 2026",
-    type: "Hike",
-    about: "Sunlight pouring through bare trees on a leaf-covered trail, the morning after a day of rain.",
-    thumb: "assets/thumb_hiltonfalls.jpg"
   }
 ];
