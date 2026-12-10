@@ -119,7 +119,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 .socials a:hover i{transform:translateY(-4px)}
 .socials svg{width:30px;height:30px;fill:#fff}
 .socials .sc svg{fill:#111}
-.strava{margin-top:30px;color:var(--soft)}
+.socials small{display:block;margin-top:-4px;font-size:13px;color:var(--soft);line-height:1.25;text-align:center}
 
 footer{background:#0a1711;color:#b8c3b0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:26px max(5vw,16px)}
@@ -200,7 +200,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
    <div class="handle"><span>@</span>outdoorcircles</div>
    <p style="margin:0;color:var(--soft)">Same handle on every platform.</p>
    <div class="socials" id="socials"></div>
-   <p class="strava">Hike with us on Strava: join the <a href="https://www.strava.com/clubs/outdoorcircles" target="_blank" rel="noopener">Outdoor Circles club</a>.</p>
   </div>
  </section>
 </main>
@@ -284,7 +283,7 @@ const S=[
  ['threads','Threads','#000','https://www.threads.net/@outdoorcircles'],
  ['pinterest','Pinterest','#e60023','https://www.pinterest.com/outdoorcircles'],
  ['strava','Strava','#fc4c02','https://www.strava.com/clubs/outdoorcircles']];
-document.getElementById('socials').innerHTML=S.map(([k,n,c,u])=>`<a href="${u}" target="_blank" rel="noopener" class="${k==='snapchat'?'sc':''}"><i style="--c:${c}"><svg aria-hidden="true"><use href="#i-${k}"/></svg></i>${n}</a>`).join('');
+document.getElementById('socials').innerHTML=S.map(([k,n,c,u])=>`<a href="${u}" target="_blank" rel="noopener" class="${k==='snapchat'?'sc':''}"><i style="--c:${c}"><svg aria-hidden="true"><use href="#i-${k}"/></svg></i>${n}${k==='strava'?'<small>Outdoor Circle Club</small>':''}</a>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
