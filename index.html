@@ -283,7 +283,7 @@ const S=[
  ['threads','Threads','#000','https://www.threads.net/@outdoorcircles'],
  ['pinterest','Pinterest','#e60023','https://www.pinterest.com/outdoorcircles'],
  ['strava','Strava','#fc4c02','https://www.strava.com/clubs/outdoorcircles']];
-document.getElementById('socials').innerHTML=S.map(([k,n,c,u])=>`<a href="${u}" target="_blank" rel="noopener" class="${k==='snapchat'?'sc':''}"><i style="--c:${c}"><svg aria-hidden="true"><use href="#i-${k}"/></svg></i>${n}${k==='strava'?'<small>Outdoor Circle Club</small>':''}</a>`).join('');
+document.getElementById('socials').innerHTML=S.map(([k,n,c,u])=>`<a href="${u}" target="_blank" rel="noopener" class="${k==='snapchat'?'sc':''}"><i style="--c:${c}"><svg aria-hidden="true"><use href="#i-${k}"/></svg></i>${n}${k==='strava'?'<small>Outdoor Circles Club</small>':''}</a>`).join('');
 document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
