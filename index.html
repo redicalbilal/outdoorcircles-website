@@ -48,14 +48,15 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 .brand img{width:44px;height:44px;border-radius:50%}
 .nav a.l{text-decoration:none;font-weight:500;padding:10px 4px}
 .nav a.l:hover,.nav a.l[aria-current=true]{color:var(--orange)}
-.cats{display:flex;gap:18px}
+.links,.cats{display:flex;align-items:center;gap:18px}
+.nav a.l{white-space:nowrap}
 .cats a.l{font-weight:600}
 .tags a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;background:rgba(16,38,28,.7);text-decoration:none;min-height:34px}
 .tags a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--orange)}
 .tags a:hover{background:rgba(16,38,28,.95)}
 .catnote{color:var(--soft);margin:8px 0 0;max-width:60ch}
 .nav .btn{min-height:42px;padding:0 16px;font-size:15px}
-@media(max-width:720px){.nav{flex-wrap:wrap;row-gap:4px}.nav>a.l{display:none}.brand span{font-size:17px}.cats{order:9;width:100%;justify-content:space-between;gap:4px}.cats a.l{padding:8px 4px}.nav{gap:10px}.nav .btn{padding:0 12px;font-size:14px;min-height:40px}.brand span{font-size:16px}html{scroll-padding-top:112px}}
+@media(max-width:720px){.nav{flex-wrap:wrap;row-gap:4px}.brand span{font-size:17px}.links{order:9;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;gap:6px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.links::-webkit-scrollbar{display:none}.links.end{-webkit-mask-image:none;mask-image:none}.links>*{flex-shrink:0}.cats{gap:6px}.links a.l{padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.08);font-size:15px}.links a.l[aria-current=true]{background:rgba(255,255,255,.16)}.links{padding-bottom:4px}.nav{gap:10px}.nav .btn{padding:0 12px;font-size:14px;min-height:40px}.brand span{font-size:16px}html{scroll-padding-top:112px}}
 
 /* hero */
 .hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:var(--cream);
@@ -163,11 +164,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <header>
  <nav class="nav" aria-label="Main">
   <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Outdoor Circles</span></a>
-  <div class="cats" aria-label="Video categories"><a class="l" href="#hike">Hike</a><a class="l" href="#camp">Camp</a><a class="l" href="#cook">Cook</a><a class="l" href="#explore">Explore</a></div>
-  <a class="l" href="#hike-invite">Saturday hike</a>
-  <a class="l" href="#photos">Photos</a>
-  <a class="l" href="#about">About</a>
-  <a class="l" href="#follow">Follow</a>
+  <div class="links">
+   <div class="cats" aria-label="Video categories"><a class="l" href="#hike">Hike</a><a class="l" href="#camp">Camp</a><a class="l" href="#cook">Cook</a><a class="l" href="#explore">Explore</a></div>
+   <a class="l" href="#hike-invite">Saturday hike</a>
+   <a class="l" href="#photos">Photos</a>
+   <a class="l" href="#about">About</a>
+   <a class="l" href="#follow">Follow</a>
+  </div>
   <a class="btn yt" href="https://www.youtube.com/@outdoorcircles?sub_confirmation=1" target="_blank" rel="noopener"><svg><use href="#i-youtube"/></svg>Subscribe</a>
  </nav>
 </header>
@@ -275,6 +278,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <div class="box"><button class="x" id="lclose">Close ✕</button><img id="limg" alt=""><p class="cap" id="lcap"></p></div>
 </div>
 
+<script>
+// Mobile tab row: drop the right-edge fade once scrolled to the end
+(()=>{const L=document.querySelector('.links');if(!L)return;const f=()=>L.classList.toggle('end',L.scrollLeft+L.clientWidth>=L.scrollWidth-2);L.addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();
+</script>
 <script src="videos.js"></script>
 <script src="photos.js"></script>
 <script>
