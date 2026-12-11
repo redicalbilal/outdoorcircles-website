@@ -124,6 +124,24 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 footer{background:#0a1711;color:#b8c3b0;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:26px max(5vw,16px)}
 
+/* photo gallery */
+.photos{background:var(--card);border-block:1px solid var(--line)}
+.pgrid{columns:3 280px;column-gap:22px;margin-top:28px}
+.pcard{break-inside:avoid;margin:0 0 22px;background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pcard button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.pcard img{width:100%;height:auto;transition:transform .3s}
+.pcard button:hover img{transform:scale(1.03)}
+.pcard .pbox{overflow:hidden}
+.pcard .txt{padding:14px 18px 18px}
+.pcard h3{margin:6px 0 6px}
+.pcard p{margin:0;color:var(--soft);font-size:15px}
+.pmore{margin-top:8px;text-align:center}
+.lbox .box{width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column}
+.lbox img{max-height:calc(100vh - 210px);width:auto;max-width:100%;margin:0 auto;border-radius:12px}
+.lbox .cap{color:#efe7d3;margin:12px auto 0;max-width:70ch;text-align:center;font-size:15px}
+.lbox .cap b{display:block;color:#fff;font-size:18px}
+@media(prefers-reduced-motion:reduce){.pcard img{transition:none}}
+
 /* modal */
 .modal{position:fixed;inset:0;z-index:50;background:rgba(5,12,9,.88);display:none;place-items:center;padding:16px}
 .modal.on{display:grid}
@@ -139,6 +157,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <nav class="nav" aria-label="Main">
   <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Outdoor Circles</span></a>
   <div class="cats" aria-label="Video categories"><a class="l" href="#hike">Hike</a><a class="l" href="#camp">Camp</a><a class="l" href="#cook">Cook</a><a class="l" href="#explore">Explore</a></div>
+  <a class="l" href="#photos">Photos</a>
   <a class="l" href="#about">About</a>
   <a class="l" href="#follow">Follow</a>
   <a class="btn yt" href="https://www.youtube.com/@outdoorcircles?sub_confirmation=1" target="_blank" rel="noopener"><svg><use href="#i-youtube"/></svg>Subscribe</a>
@@ -178,6 +197,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   </div>
  </section>
 
+ <section class="band photos" id="photos">
+  <div class="wrap">
+   <div class="vhead">
+    <div><h2>Photo gallery</h2><p class="catnote">Every photo we share on social media, newest first.</p></div>
+    <a class="btn ghost" href="https://www.instagram.com/outdoorcircles" target="_blank" rel="noopener">More on Instagram</a>
+   </div>
+   <div class="pgrid" id="pgrid"></div>
+   <div class="pmore" id="pmore"></div>
+  </div>
+ </section>
+
  <section class="band about" id="about">
   <div class="wrap">
    <img src="assets/logo.png" alt="Outdoor Circles round logo">
@@ -210,7 +240,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <div class="box"><button class="x" id="close">Close ✕</button><div class="player" id="mplayer"></div></div>
 </div>
 
+<div class="modal lbox" id="lbox" role="dialog" aria-modal="true" aria-label="Photo">
+ <div class="box"><button class="x" id="lclose">Close ✕</button><img id="limg" alt=""><p class="cap" id="lcap"></p></div>
+</div>
+
 <script src="videos.js"></script>
+<script src="photos.js"></script>
 <script>
 {
 const V=(window.VIDEOS||[]).filter(v=>v&&v.title);
@@ -272,6 +307,30 @@ const shut=()=>{modal.classList.remove('on');mp.innerHTML=''};
 document.getElementById('close').addEventListener('click',shut);
 modal.addEventListener('click',e=>{if(e.target===modal)shut()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
+
+// Photo gallery: each photo appears only once its "live" time has passed.
+const now=Date.now();
+const P=(window.PHOTOS||[]).filter(p=>p&&p.title&&p.image&&!(Date.parse(p.live)>now))
+ .sort((a,b)=>(Date.parse(b.live)||0)-(Date.parse(a.live)||0));
+const pgrid=document.getElementById('pgrid'),pmore=document.getElementById('pmore');
+const PSTEP=9;let pshown=PSTEP;
+function renderPhotos(){
+ pgrid.innerHTML=P.length?P.slice(0,pshown).map((p,i)=>`<figure class="pcard">
+  <button type="button" class="pbox" data-p="${i}" aria-label="Open photo: ${esc(p.title)}"><img src="${esc(p.image)}" alt="${esc(p.title)}, ${esc(p.place)}" loading="lazy"></button>
+  <figcaption class="txt"><div class="meta"><b>${esc(p.cat)}</b><span>${esc(p.place)}</span><span>${esc(p.date)}</span></div><h3>${esc(p.title)}</h3><p>${esc(p.caption)}</p></figcaption></figure>`).join('')
+  :'<p class="empty">New photos are on the way.</p>';
+ pmore.innerHTML=P.length>pshown?'<button type="button" class="btn ghost" id="pmorebtn">Show more photos</button>':'';
+}
+renderPhotos();
+pmore.addEventListener('click',e=>{if(e.target.id==='pmorebtn'){pshown+=PSTEP;renderPhotos()}});
+const lbox=document.getElementById('lbox'),limg=document.getElementById('limg'),lcap=document.getElementById('lcap');
+pgrid.addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;const p=P[+b.dataset.p];
+ limg.src=p.image;limg.alt=p.title;lcap.innerHTML=`<b>${esc(p.title)}</b>${esc(p.place)} · ${esc(p.date)}`;
+ lbox.classList.add('on');document.getElementById('lclose').focus()});
+const lshut=()=>{lbox.classList.remove('on');limg.removeAttribute('src')};
+document.getElementById('lclose').addEventListener('click',lshut);
+lbox.addEventListener('click',e=>{if(e.target===lbox)lshut()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lshut()});
 
 const S=[
  ['youtube','YouTube','#e8291c','https://www.youtube.com/@outdoorcircles'],
