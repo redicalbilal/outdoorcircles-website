@@ -50,12 +50,13 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 .nav a.l:hover,.nav a.l[aria-current=true]{color:var(--orange)}
 .cats{display:flex;gap:18px}
 .cats a.l{font-weight:600}
+.sects{display:flex;gap:18px}
 .tags a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;background:rgba(16,38,28,.7);text-decoration:none;min-height:34px}
 .tags a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--orange)}
 .tags a:hover{background:rgba(16,38,28,.95)}
 .catnote{color:var(--soft);margin:8px 0 0;max-width:60ch}
 .nav .btn{min-height:42px;padding:0 16px;font-size:15px}
-@media(max-width:720px){.nav{flex-wrap:wrap;row-gap:4px}.nav>a.l{display:none}.brand span{font-size:17px}.cats{order:9;width:100%;justify-content:space-between;gap:4px}.cats a.l{padding:8px 4px}.nav{gap:10px}.nav .btn{padding:0 12px;font-size:14px;min-height:40px}.brand span{font-size:16px}html{scroll-padding-top:112px}}
+@media(max-width:720px){.nav{flex-wrap:wrap;row-gap:4px}.sects{order:10;width:100%;justify-content:space-between;gap:4px;border-top:1px solid rgba(239,231,211,.15);padding-top:2px}.sects a.l{padding:6px 4px;font-size:14px;opacity:.85}.brand span{font-size:17px}.cats{order:9;width:100%;justify-content:space-between;gap:4px}.cats a.l{padding:8px 4px}.nav{gap:10px}.nav .btn{padding:0 12px;font-size:14px;min-height:40px}.brand span{font-size:16px}html{scroll-padding-top:150px}}
 
 /* hero */
 .hero{position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:var(--cream);
@@ -164,10 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <nav class="nav" aria-label="Main">
   <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Outdoor Circles</span></a>
   <div class="cats" aria-label="Video categories"><a class="l" href="#hike">Hike</a><a class="l" href="#camp">Camp</a><a class="l" href="#cook">Cook</a><a class="l" href="#explore">Explore</a></div>
-  <a class="l" href="#hike-invite">Saturday hike</a>
-  <a class="l" href="#photos">Photos</a>
-  <a class="l" href="#about">About</a>
-  <a class="l" href="#follow">Follow</a>
+  <div class="sects"><a class="l" href="#hike-invite">Saturday hike</a><a class="l" href="#photos">Photos</a><a class="l" href="#about">About</a><a class="l" href="#follow">Follow</a></div>
   <a class="btn yt" href="https://www.youtube.com/@outdoorcircles?sub_confirmation=1" target="_blank" rel="noopener"><svg><use href="#i-youtube"/></svg>Subscribe</a>
  </nav>
 </header>
