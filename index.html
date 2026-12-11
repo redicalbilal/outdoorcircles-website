@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Outdoor Circles</title>
 <meta name="claude:search" content="Home page for a hiking and outdoor video channel, with a full-width forest photo, the latest video, a filterable grid of trail videos and links to every social account. Dark forest green with cream text and an orange accent, like a trail guide or a park visitor centre poster. A creator website or video portfolio.">
-<meta name="description" content="Outdoor Circles: live with more joy by staying close to nature. Hiking, camping, wild cooking and exploring new places anywhere in the world. Follow @outdoorcircles everywhere.">
+<meta name="description" content="Outdoor Circles: live with more joy by staying close to nature. Hiking, camping, wild cooking and exploring new places anywhere in the world. Follow @OutdoorCircles everywhere.">
 <meta property="og:title" content="Outdoor Circles">
 <meta property="og:description" content="Hike · Camp · Cook · Explore. A happier life, lived closer to nature.">
 <meta property="og:image" content="https://www.outdoorcircles.com/assets/hero.jpg">
@@ -100,6 +100,13 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 
 /* about */
 .about{background:var(--forest);color:var(--cream)}
+.hike{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.hike img{width:100%;height:auto;border-radius:18px;box-shadow:0 12px 32px rgba(0,0,0,.25);cursor:zoom-in}
+.hike h3{font-size:clamp(24px,2.6vw,32px);font-weight:800;margin:6px 0 12px}
+.hike .when{display:inline-block;background:var(--orange);color:#10261c;font-weight:700;border-radius:999px;padding:6px 16px}
+.hike ul{list-style:none;padding:0;margin:18px 0 22px;display:grid;gap:8px;color:var(--soft)}
+.hike ul b{color:var(--ink)}
+@media(max-width:820px){.hike{grid-template-columns:1fr}}
 .about .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
 .about img{width:clamp(150px,20vw,240px);border-radius:50%}
 .about p{max-width:62ch;color:#dcd5c2}
@@ -157,6 +164,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
  <nav class="nav" aria-label="Main">
   <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>Outdoor Circles</span></a>
   <div class="cats" aria-label="Video categories"><a class="l" href="#hike">Hike</a><a class="l" href="#camp">Camp</a><a class="l" href="#cook">Cook</a><a class="l" href="#explore">Explore</a></div>
+  <a class="l" href="#hike-invite">Saturday hike</a>
   <a class="l" href="#photos">Photos</a>
   <a class="l" href="#about">About</a>
   <a class="l" href="#follow">Follow</a>
@@ -173,10 +181,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <p>Outdoor Circles is for everyone who feels better outside. We hike, camp, cook in the wild and explore new places within reach, wherever in the world you are. Come along and bring a little more nature, and a lot more joy, into every day.</p>
     <div class="cta">
      <a class="btn yt" href="#latest"><svg><use href="#i-youtube"/></svg>Watch the latest video</a>
-     <a class="btn ghost" href="#follow">Follow @outdoorcircles</a>
+     <a class="btn ghost" href="#follow">Follow @OutdoorCircles</a>
     </div>
    </div>
    <img class="badge" src="assets/logo.png" alt="Outdoor Circles badge">
+  </div>
+ </section>
+
+ <section class="band" id="hike-invite">
+  <div class="wrap">
+   <h2>Join our Saturday hike</h2>
+   <div class="hike">
+    <a href="assets/hikes/HikeInvite_2026-12-12_4x5.jpg" target="_blank" rel="noopener"><img src="assets/hikes/HikeInvite_2026-12-12_4x5.jpg" alt="Invitation card: Saturday Morning Hike, Rattlesnake Point to Crawford Lake loop, Saturday December 12 at 7:00 AM, meet at FreshCo Milton" loading="lazy" width="1080" height="1350"></a>
+    <div>
+     <span class="when">Sat, Dec 12 · 7:00 AM</span>
+     <h3>Rattlesnake Point to Crawford Lake loop</h3>
+     <p>An easier route this week along the Niagara Escarpment, with big canyon views, quiet forest and a walk around Crawford Lake. Everyone is welcome.</p>
+     <ul>
+      <li><b>Meet:</b> FreshCo Milton, 7:00 AM sharp</li>
+      <li><b>Start:</b> Rattlesnake Point Conservation Area, 7200 Appleby Line, Milton</li>
+      <li><b>Hike:</b> 12.3 km loop · 251 m climb · about 2 h 50 min</li>
+      <li><b>Sights:</b> Nassagaweya Canyon &amp; Buffalo Crag lookouts, Crawford Lake boardwalk</li>
+      <li><b>Bring:</b> water, snacks, warm layers and good shoes</li>
+     </ul>
+     <a class="btn ghost" href="#follow">Follow @OutdoorCircles for weekly hikes</a>
+     <p class="catnote" style="font-size:12px">Photos on the card: jockrutherford (CC BY-SA 2.0), Whpq and Mhsheikholeslami (CC BY-SA 4.0), via Wikimedia Commons.</p>
+    </div>
+   </div>
   </div>
  </section>
 
