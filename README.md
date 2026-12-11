@@ -10,4 +10,9 @@ The Outdoor Circles website, hosted free on GitHub Pages.
 
 Or just send the YouTube link to Claude in the OutdoorCircles project and it will add it for you.
 
+## Adding a photo post to the gallery
+1. Upload the image to the `photos` folder (the 4x5 version if there is one, otherwise 16x9, about 1600 px on the long side).
+2. Open `photos.js`, copy one photo block, paste it at the top of the list, and change the title, live time, date, category, place, caption and image path.
+3. Commit. The photo stays hidden on the site until its `live` time (Toronto time), so scheduled posts can be added ahead of time.
+
 Social icons: Simple Icons (CC0).
