@@ -71,6 +71,33 @@ window.PHOTOS = [
     image: "photos/CedarBridge_4x5.jpg"
   },
   {
+    title: "Tea for the Whole Circle",
+    live: "2026-12-12T16:30:00-05:00",
+    date: "December 12, 2026",
+    cat: "Cook",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Thermos, cups and snacks lined up on the rail at Hilton Falls ☕ Every Saturday we hike, then we pour the tea. Come join the circle!",
+    image: "photos/HiltonFallsTea_TeaForTheCircle_4x5.jpg"
+  },
+  {
+    title: "Worth Every Step",
+    live: "2026-12-12T16:30:00-05:00",
+    date: "December 12, 2026",
+    cat: "Cook",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "A hot cup of tea right in front of Hilton Falls after a near-zero Saturday morning hike ☕🌲",
+    image: "photos/HiltonFallsTea_WorthEveryStep_4x5.jpg"
+  },
+  {
+    title: "Tea at Hilton Falls",
+    live: "2026-12-12T16:30:00-05:00",
+    date: "December 12, 2026",
+    cat: "Cook",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Is there a better place for tea after an intense Saturday hike? ☕ It was close to zero this morning, so the thermos came out the moment we reached Hilton Falls. Hot tea, a cold rock and the waterfall right in front of us. Worth every step. 🥾 We hike every Saturday morning, and everyone is welcome. Comment \"I'm in\" 👇 or tag the friend who always brings the snacks.",
+    image: "photos/HiltonFallsTea_4x5.jpg"
+  },
+  {
     title: "Crystal Clear",
     live: "2026-12-12T18:00:00-05:00",
     date: "December 12, 2026",
