@@ -17,6 +17,42 @@
 
 window.PHOTOS = [
   {
+    title: "The Leaning Birch",
+    live: "2026-12-15T00:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Hike",
+    place: "Ontario cedar forest trail",
+    caption: "This birch leaned all the way over the creek and kept on growing 🌳💧 Cedars, moss and a stream running underneath. Nature always finds a way. What's the most unusual tree you've passed on a hike? 👇",
+    image: "photos/LeaningBirch_4x5.jpg"
+  },
+  {
+    title: "Bare Woods, Big Sky",
+    live: "2026-12-14T20:00:00-05:00",
+    date: "December 14, 2026",
+    cat: "Explore",
+    place: "Ontario wetland forest trail",
+    caption: "When the leaves are down, the sky comes through 🌤️🍂 Tall bare trees, a carpet of leaves and big clouds above. Late-season woods have their own kind of beauty. Do you hike more in summer or late fall? 👇",
+    image: "photos/BareWoodsBigSky_4x5.jpg"
+  },
+  {
+    title: "One Plank at a Time",
+    live: "2026-12-14T12:00:00-05:00",
+    date: "December 14, 2026",
+    cat: "Hike",
+    place: "Ontario forest creek boardwalk",
+    caption: "One plank at a time 🥾🌿 An old wooden boardwalk over a clear spring creek. Watch your step, enjoy the view below your boots. Boardwalk or stepping stones? 👇",
+    image: "photos/PlankBoardwalk_4x5.jpg"
+  },
+  {
+    title: "Salmon in the Shallows",
+    live: "2026-12-14T08:00:00-05:00",
+    date: "December 14, 2026",
+    cat: "Explore",
+    place: "Ganaraska River, Port Hope, Ontario",
+    caption: "Count the fins 🐟🐟🐟 Just downstream of the dam, the shallows were packed with salmon resting before their next push upriver. Dorsal fins breaking the surface everywhere you looked. How many can you spot? 👇",
+    image: "photos/SalmonShallows_4x5.jpg"
+  },
+  {
     title: "Where Winter Fall Meets the Reservoir",
     live: "2026-12-13T18:00:00-05:00",
     date: "December 13, 2026",
