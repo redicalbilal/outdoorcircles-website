@@ -71,6 +71,15 @@ window.PHOTOS = [
     image: "photos/CedarBridge_4x5.jpg"
   },
   {
+    title: "Crystal Clear",
+    live: "2026-12-12T18:00:00-05:00",
+    date: "December 12, 2026",
+    cat: "Hike",
+    place: "Ontario forest creek",
+    caption: "So clear you can count the leaves on the bottom 🍂💧 We crossed this little creek on a boardwalk and couldn't stop looking down. Fresh green watercress, moss and autumn leaves under glass-clear water. Would you dip your hand in? 👇",
+    image: "photos/CrystalClearCreek_16x9.jpg"
+  },
+  {
     title: "Tea for the Whole Circle",
     live: "2026-12-12T16:30:00-05:00",
     date: "December 12, 2026",
@@ -96,15 +105,6 @@ window.PHOTOS = [
     place: "Hilton Falls Conservation Area, Milton, Ontario",
     caption: "Is there a better place for tea after an intense Saturday hike? ☕ It was close to zero this morning, so the thermos came out the moment we reached Hilton Falls. Hot tea, a cold rock and the waterfall right in front of us. Worth every step. 🥾 We hike every Saturday morning, and everyone is welcome. Comment \"I'm in\" 👇 or tag the friend who always brings the snacks.",
     image: "photos/HiltonFallsTea_4x5.jpg"
-  },
-  {
-    title: "Crystal Clear",
-    live: "2026-12-12T18:00:00-05:00",
-    date: "December 12, 2026",
-    cat: "Hike",
-    place: "Ontario forest creek",
-    caption: "So clear you can count the leaves on the bottom 🍂💧 We crossed this little creek on a boardwalk and couldn't stop looking down. Fresh green watercress, moss and autumn leaves under glass-clear water. Would you dip your hand in? 👇",
-    image: "photos/CrystalClearCreek_16x9.jpg"
   },
   {
     title: "Where the Salmon Run",
