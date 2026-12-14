@@ -17,6 +17,78 @@
 
 window.PHOTOS = [
   {
+    title: "Look Up",
+    live: "2026-12-16T00:00:00-05:00",
+    date: "December 16, 2026",
+    cat: "Explore",
+    place: "Ontario pine forest trail",
+    caption: "A reminder for the middle of the week: look up 🌲☀️ Tall pines, winter sun breaking through and a whole sky above the trail. When was the last time you stopped and looked up? 👇",
+    image: "photos/LookUp_4x5.jpg"
+  },
+  {
+    title: "Blue Sky Over the Reservoir",
+    live: "2026-12-15T20:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Reservoir, Milton, Ontario",
+    caption: "Not a cloud in the sky and water like a mirror 💙 We crossed the dam at the Hilton Falls reservoir and had to stop. The hills on both sides reflected perfectly in the still water. Morning walk or sunset walk by the water? 👇",
+    image: "photos/BlueSkyReservoir_4x5.jpg"
+  },
+  {
+    title: "Follow the Blue Blaze",
+    live: "2026-12-15T12:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Lunch-break daydream: a quiet gravel trail, low winter sun and a blue blaze pointing the way 🔵🌲 No map needed today. Just follow the markers. Would you go left into the woods or keep straight? 👇",
+    image: "photos/FollowTheBlueBlaze_4x5.jpg"
+  },
+  {
+    title: "Made It to the Falls",
+    live: "2026-12-15T08:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "The moment the trail opens up and there it is 💧🥾 Hilton Falls, the old stone arch and the crew taking it all in. Every step of the hike was worth this view. Who do you always hike with? Tag them 👇",
+    image: "photos/MadeItToTheFalls_4x5.jpg"
+  },
+  {
+    title: "The Leaning Birch",
+    live: "2026-12-15T00:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Hike",
+    place: "Ontario cedar forest trail",
+    caption: "This birch leaned all the way over the creek and kept on growing 🌳💧 Cedars, moss and a stream running underneath. Nature always finds a way. What's the most unusual tree you've passed on a hike? 👇",
+    image: "photos/LeaningBirch_4x5.jpg"
+  },
+  {
+    title: "Bare Woods, Big Sky",
+    live: "2026-12-14T20:00:00-05:00",
+    date: "December 14, 2026",
+    cat: "Explore",
+    place: "Ontario wetland forest trail",
+    caption: "When the leaves are down, the sky comes through 🌤️🍂 Tall bare trees, a carpet of leaves and big clouds above. Late-season woods have their own kind of beauty. Do you hike more in summer or late fall? 👇",
+    image: "photos/BareWoodsBigSky_4x5.jpg"
+  },
+  {
+    title: "One Plank at a Time",
+    live: "2026-12-14T12:00:00-05:00",
+    date: "December 14, 2026",
+    cat: "Hike",
+    place: "Ontario forest creek boardwalk",
+    caption: "One plank at a time 🥾🌿 An old wooden boardwalk over a clear spring creek. Watch your step, enjoy the view below your boots. Boardwalk or stepping stones? 👇",
+    image: "photos/PlankBoardwalk_4x5.jpg"
+  },
+  {
+    title: "Salmon in the Shallows",
+    live: "2026-12-14T08:00:00-05:00",
+    date: "December 14, 2026",
+    cat: "Explore",
+    place: "Ganaraska River, Port Hope, Ontario",
+    caption: "Count the fins 🐟🐟🐟 Just downstream of the dam, the shallows were packed with salmon resting before their next push upriver. Dorsal fins breaking the surface everywhere you looked. How many can you spot? 👇",
+    image: "photos/SalmonShallows_4x5.jpg"
+  },
+  {
     title: "Where Winter Fall Meets the Reservoir",
     live: "2026-12-13T18:00:00-05:00",
     date: "December 13, 2026",
@@ -42,6 +114,33 @@ window.PHOTOS = [
     place: "Ontario forest creek",
     caption: "So clear you can count the leaves on the bottom 🍂💧 We crossed this little creek on a boardwalk and couldn't stop looking down. Fresh green watercress, moss and autumn leaves under glass-clear water. Would you dip your hand in? 👇",
     image: "photos/CrystalClearCreek_16x9.jpg"
+  },
+  {
+    title: "Tea for the Whole Circle",
+    live: "2026-12-12T16:30:00-05:00",
+    date: "December 12, 2026",
+    cat: "Cook",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Thermos, cups and snacks lined up on the rail at Hilton Falls ☕ Every Saturday we hike, then we pour the tea. Come join the circle!",
+    image: "photos/HiltonFallsTea_TeaForTheCircle_4x5.jpg"
+  },
+  {
+    title: "Worth Every Step",
+    live: "2026-12-12T16:30:00-05:00",
+    date: "December 12, 2026",
+    cat: "Cook",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "A hot cup of tea right in front of Hilton Falls after a near-zero Saturday morning hike ☕🌲",
+    image: "photos/HiltonFallsTea_WorthEveryStep_4x5.jpg"
+  },
+  {
+    title: "Tea at Hilton Falls",
+    live: "2026-12-12T16:30:00-05:00",
+    date: "December 12, 2026",
+    cat: "Cook",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Is there a better place for tea after an intense Saturday hike? ☕ It was close to zero this morning, so the thermos came out the moment we reached Hilton Falls. Hot tea, a cold rock and the waterfall right in front of us. Worth every step. 🥾 We hike every Saturday morning, and everyone is welcome. Comment \"I'm in\" 👇 or tag the friend who always brings the snacks.",
+    image: "photos/HiltonFallsTea_4x5.jpg"
   },
   {
     title: "Where the Salmon Run",
