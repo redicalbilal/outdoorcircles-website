@@ -17,6 +17,42 @@
 
 window.PHOTOS = [
   {
+    title: "Look Up",
+    live: "2026-12-16T00:00:00-05:00",
+    date: "December 16, 2026",
+    cat: "Explore",
+    place: "Ontario pine forest trail",
+    caption: "A reminder for the middle of the week: look up 🌲☀️ Tall pines, winter sun breaking through and a whole sky above the trail. When was the last time you stopped and looked up? 👇",
+    image: "photos/LookUp_4x5.jpg"
+  },
+  {
+    title: "Blue Sky Over the Reservoir",
+    live: "2026-12-15T20:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Reservoir, Milton, Ontario",
+    caption: "Not a cloud in the sky and water like a mirror 💙 We crossed the dam at the Hilton Falls reservoir and had to stop. The hills on both sides reflected perfectly in the still water. Morning walk or sunset walk by the water? 👇",
+    image: "photos/BlueSkyReservoir_4x5.jpg"
+  },
+  {
+    title: "Follow the Blue Blaze",
+    live: "2026-12-15T12:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Lunch-break daydream: a quiet gravel trail, low winter sun and a blue blaze pointing the way 🔵🌲 No map needed today. Just follow the markers. Would you go left into the woods or keep straight? 👇",
+    image: "photos/FollowTheBlueBlaze_4x5.jpg"
+  },
+  {
+    title: "Made It to the Falls",
+    live: "2026-12-15T08:00:00-05:00",
+    date: "December 15, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "The moment the trail opens up and there it is 💧🥾 Hilton Falls, the old stone arch and the crew taking it all in. Every step of the hike was worth this view. Who do you always hike with? Tag them 👇",
+    image: "photos/MadeItToTheFalls_4x5.jpg"
+  },
+  {
     title: "The Leaning Birch",
     live: "2026-12-15T00:00:00-05:00",
     date: "December 15, 2026",
