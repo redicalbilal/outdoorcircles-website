@@ -27,7 +27,7 @@ window.PHOTOS = [
   },
   {
     title: "Blue Sky Over the Reservoir",
-    live: "2026-12-15T20:00:00-05:00",
+    live: "2026-12-15T18:00:00-05:00",
     date: "December 15, 2026",
     cat: "Explore",
     place: "Hilton Falls Reservoir, Milton, Ontario",
@@ -63,7 +63,7 @@ window.PHOTOS = [
   },
   {
     title: "Bare Woods, Big Sky",
-    live: "2026-12-14T20:00:00-05:00",
+    live: "2026-12-14T18:48:00-05:00",
     date: "December 14, 2026",
     cat: "Explore",
     place: "Ontario wetland forest trail",
