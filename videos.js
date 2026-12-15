@@ -15,6 +15,14 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/ukMTsxDlDWw",
+    title: "Look Twice! Crystal Water at Hilton Falls",
+    place: "Hilton Falls, Ontario",
+    month: "December 2026",
+    cats: ["Hike"],
+    about: "Stop for a second look at the crystal-clear water along the trail at Hilton Falls."
+  },
+  {
     youtube: "https://youtu.be/KSziGl7H8a8",
     title: "Tea Break After a 10 km Mountain Hike",
     place: "Hilton Winter Fall, Ontario",
@@ -64,5 +72,13 @@ window.VIDEOS = [
     month: "YouTube Short",
     cats: ["Explore"],
     about: "Grey skies, calm water, clear head."
+  },
+  {
+    youtube: "https://youtube.com/shorts/qY7IfK8rcao",
+    title: "Look Twice! Crystal Water at Hilton Falls",
+    place: "Hilton Falls, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "The short version: crystal-clear water at Hilton Falls."
   }
 ];
