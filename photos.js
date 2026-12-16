@@ -17,6 +17,96 @@
 
 window.PHOTOS = [
   {
+    title: "Hilton Falls and the Old Stone Arch",
+    live: "2026-12-21T08:00:00-05:00",
+    date: "December 21, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Hilton Falls from above 💧🌲 The falls dropping into the gorge, with the old mill's stone arch hiding just out of frame. Have you been to Hilton Falls? 👇",
+    image: "photos/HiltonFallsStoneArch_4x5.jpg"
+  },
+  {
+    title: "Creek From the Footbridge",
+    live: "2026-12-20T18:00:00-05:00",
+    date: "December 20, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Looking down from the footbridge 🌊🌿 Calm water, mossy rocks and the sky reflected in the creek. Would you stop here for a break? 👇",
+    image: "photos/CreekFromTheFootbridge_4x5.jpg"
+  },
+  {
+    title: "Reaching for the Sky",
+    live: "2026-12-20T08:00:00-05:00",
+    date: "December 20, 2026",
+    cat: "Hike",
+    place: "Ontario forest trail",
+    caption: "Tall trees, blue sky and not a sound but the wind 🌳💙 Sometimes the best view on the hike is straight up. What's the most peaceful trail you know? 👇",
+    image: "photos/ReachingForTheSky_4x5.jpg"
+  },
+  {
+    title: "Whitewater Through the Rocks",
+    live: "2026-12-19T18:00:00-05:00",
+    date: "December 19, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Whitewater squeezing through the rock gorge 💦🪨 You could hear it long before you could see it. Waterfalls or quiet lakes? 👇",
+    image: "photos/WhitewaterThroughTheRocks_4x5.jpg"
+  },
+  {
+    title: "Sunlight Below the Falls",
+    live: "2026-12-19T08:00:00-05:00",
+    date: "December 19, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Below the falls, the sun breaks through the cedars and the creek keeps on running ☀️💧 A slow Saturday-morning kind of view. Where's your favourite spot to slow down on the trail? 👇",
+    image: "photos/SunlightBelowTheFalls_4x5.jpg"
+  },
+  {
+    title: "Leaf-Covered Cedar Trail",
+    live: "2026-12-18T18:00:00-05:00",
+    date: "December 18, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "A carpet of leaves under the cedars 🍂🌲 Blue blaze on the tree, soft trail underfoot, weekend loading. Where are you hiking this weekend? 👇",
+    image: "photos/LeafCoveredCedarTrail_4x5.jpg"
+  },
+  {
+    title: "Boardwalk Through the Marsh",
+    live: "2026-12-18T08:00:00-05:00",
+    date: "December 18, 2026",
+    cat: "Hike",
+    place: "Ontario marsh trail",
+    caption: "A zig-zag boardwalk through the marsh 🪵🌾 Frosty grass, morning light and the trail leading on. Left or right at the bend? 👇",
+    image: "photos/BoardwalkThroughTheMarsh_4x5.jpg"
+  },
+  {
+    title: "Long Shadows",
+    live: "2026-12-17T18:00:00-05:00",
+    date: "December 17, 2026",
+    cat: "Hike",
+    place: "Ontario forest trail",
+    caption: "Long shadows, crunchy leaves and the crew up ahead 🍂☀️ Late-afternoon light makes every trail feel endless. What's your favourite time of day to hike? 👇",
+    image: "photos/LongShadows_4x5.jpg"
+  },
+  {
+    title: "Out of the Cedar Tunnel",
+    live: "2026-12-17T08:00:00-05:00",
+    date: "December 17, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Stepping out of the cedar tunnel into the light 🌲🥾 The crew waiting at the bend, ready for the next stretch. Who's your go-to trail buddy? Tag them 👇",
+    image: "photos/OutOfTheCedarTunnel_4x5.jpg"
+  },
+  {
+    title: "Golden Hour by the Creek",
+    live: "2026-12-16T18:00:00-05:00",
+    date: "December 16, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "That warm low sun over the creek 🌅🍂 Bare trees, red brush and the sound of water. Winter golden hour hits different. Morning person or golden-hour person? 👇",
+    image: "photos/GoldenHourByTheCreek_4x5.jpg"
+  },
+  {
     title: "Look Up",
     live: "2026-12-16T00:00:00-05:00",
     date: "December 16, 2026",
