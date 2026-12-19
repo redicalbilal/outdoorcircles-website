@@ -8,6 +8,8 @@ The Outdoor Circles website, hosted free on GitHub Pages.
 3. Copy one video block, paste it at the top of the list, and change the link, title, place, month, type and the line about it.
 4. Click **Commit changes**. The site updates in a minute or two.
 
+Add the Short too, as its own block. Use the same categories ("cats") as the video's YouTube playlists; see CLAUDE.md.
+
 Or just send the YouTube link to Claude in the OutdoorCircles project and it will add it for you.
 
 ## Adding a photo post to the gallery
