@@ -15,6 +15,14 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/bxZ-76cSReg",
+    title: "Was It Worth 12 km? Hot Tea at a Waterfall",
+    place: "Britton Tract to Hilton Falls, Ontario",
+    month: "December 2026",
+    cats: ["Hike", "Cook"],
+    about: "A 12.3 km winter hike past two waterfalls and a wide, still reservoir, with hot tea poured beside Hilton Falls."
+  },
+  {
     youtube: "https://youtu.be/ukMTsxDlDWw",
     title: "Look Twice! Crystal Water at Hilton Falls",
     place: "Hilton Falls, Ontario",
