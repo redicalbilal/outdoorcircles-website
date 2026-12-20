@@ -15,6 +15,14 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/rq7Vk2evCrE",
+    title: "First Snow of the Season at Dundas Valley ❄️ Tea Break at Sherman Falls",
+    place: "Dundas Valley, Hamilton, Ontario",
+    month: "December 2026",
+    cats: ["Hike"],
+    about: "Five hikers, 10.9 km and the season's first snowfall in Dundas Valley, with a tea break at Sherman Falls. The detailed hike video is coming soon."
+  },
+  {
     youtube: "https://youtu.be/bxZ-76cSReg",
     title: "Was It Worth 12 km? Hot Tea at a Waterfall",
     place: "Britton Tract to Hilton Falls, Ontario",

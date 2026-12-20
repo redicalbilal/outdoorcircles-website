@@ -17,6 +17,33 @@
 
 window.PHOTOS = [
   {
+    title: "First Snow at Dundas Valley",
+    live: "2026-12-19T18:00:00-05:00",
+    date: "December 19, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "First snow of the season ❄️ Five of us on the trail at Dundas Valley: 10.9 km, 249 m of climb at -3.6°C.",
+    image: "photos/DundasValleyFirstSnow_4x5.jpg"
+  },
+  {
+    title: "Sherman Falls in the First Snow",
+    live: "2026-12-19T18:00:00-05:00",
+    date: "December 19, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "Sherman Falls dusted with the season's first snow 💧❄️",
+    image: "photos/ShermanFallsFirstSnow_4x5.jpg"
+  },
+  {
+    title: "Tea Break at Sherman Falls",
+    live: "2026-12-19T18:00:00-05:00",
+    date: "December 19, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "Tea break at Sherman Falls ☕ The best way to warm up on a -3.6°C morning.",
+    image: "photos/TeaBreakShermanFalls_4x5.jpg"
+  },
+  {
     title: "Hilton Falls and the Old Stone Arch",
     live: "2026-12-21T08:00:00-05:00",
     date: "December 21, 2026",
