@@ -17,6 +17,96 @@
 
 window.PHOTOS = [
   {
+    title: "Moss and Long Shadows",
+    live: "2026-12-26T08:00:00-05:00",
+    date: "December 26, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Happy Boxing Day! 🍂🌲 Mossy rocks, fallen leaves and long morning shadows. The best way to walk off yesterday's feast. Who's heading outside today? 👇",
+    image: "photos/MossAndLongShadows_4x5.jpg"
+  },
+  {
+    title: "Creek Above the Falls",
+    live: "2026-12-25T18:00:00-05:00",
+    date: "December 25, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "The creek spreading over the rocks just above the falls 💧🪨 Calm here, and a few steps later it drops over the edge. Calm water or crashing falls? 👇",
+    image: "photos/CreekAboveTheFalls_4x5.jpg"
+  },
+  {
+    title: "Stairs to the Lookout",
+    live: "2026-12-25T08:00:00-05:00",
+    date: "December 25, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Merry Christmas from the trail! 🎄🌲 Wooden stairs dropping down through the cedars to the lookout. Wishing you and your family a peaceful day ❤️",
+    image: "photos/StairsToTheLookout_4x5.jpg"
+  },
+  {
+    title: "Tiny Planet Creek",
+    live: "2026-12-24T18:00:00-05:00",
+    date: "December 24, 2026",
+    cat: "Explore",
+    place: "Ontario forest creek",
+    caption: "Our little creek-side planet 🌍💧 A 360 view of the stream, the footbridge and the trees, all wrapped into one. Would you live on this planet? 👇",
+    image: "photos/TinyPlanetCreek_4x5.jpg"
+  },
+  {
+    title: "Tall Pines, Quiet Path",
+    live: "2026-12-24T08:00:00-05:00",
+    date: "December 24, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Christmas Eve morning in the pines 🌲🎄 Tall trunks, soft needles underfoot and total quiet. Who's squeezing in a walk before the festivities? 👇",
+    image: "photos/TallPinesQuietPath_4x5.jpg"
+  },
+  {
+    title: "Cedars on the Rock",
+    live: "2026-12-23T18:00:00-05:00",
+    date: "December 23, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Old cedars growing right out of the escarpment rock 🌲🪨 Twisted trunks, cracked stone slabs and a lookout just beyond. How old do you think these trees are? 👇",
+    image: "photos/CedarsOnTheRock_4x5.jpg"
+  },
+  {
+    title: "Into the Evergreens",
+    live: "2026-12-23T08:00:00-05:00",
+    date: "December 23, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "The trail bends and the evergreens take over 🌲🥾 A little bit of green in the middle of winter. Where does this trail lead? Guess 👇",
+    image: "photos/IntoTheEvergreens_4x5.jpg"
+  },
+  {
+    title: "Blue Creek Through the Reeds",
+    live: "2026-12-22T18:00:00-05:00",
+    date: "December 22, 2026",
+    cat: "Explore",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "A blue creek winding between red brush and golden reeds 💙🍂 The colours out here in December surprised us. Would you follow this creek? 👇",
+    image: "photos/BlueCreekThroughTheReeds_4x5.jpg"
+  },
+  {
+    title: "First Light on the Trail",
+    live: "2026-12-22T08:00:00-05:00",
+    date: "December 22, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Good morning from the trail ☀️🌲 Sun just over the trees and the boardwalk waiting up ahead. Early bird or sleep in? 👇",
+    image: "photos/FirstLightOnTheTrail_4x5.jpg"
+  },
+  {
+    title: "Sun Star on the Trail",
+    live: "2026-12-21T18:00:00-05:00",
+    date: "December 21, 2026",
+    cat: "Hike",
+    place: "Hilton Falls Conservation Area, Milton, Ontario",
+    caption: "Late sun bursting through the bare trees ☀️🍂 Long shadows across the trail and that quiet winter light. Where do you like to watch the sun go down? 👇",
+    image: "photos/SunStarOnTheTrail_4x5.jpg"
+  },
+  {
     title: "First Snow at Dundas Valley",
     live: "2026-12-19T18:00:00-05:00",
     date: "December 19, 2026",
