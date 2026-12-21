@@ -10,6 +10,9 @@
 //
 //  "cats" lists the menus the video shows under: "Hike", "Camp", "Cook", "Explore"
 //  A video can be in more than one, for example cats: ["Hike", "Cook"]
+//  Every new YouTube video AND its Short go in, each as its own block,
+//  with the same "cats" as the YouTube playlists (Hike, Camp, Cook, Explore).
+//  Full videos go at the top; Shorts go at the top of the Shorts group.
 //  "thumb" is optional. Leave it out and the YouTube thumbnail is used.
 // =====================================================================
 
@@ -43,7 +46,7 @@ window.VIDEOS = [
     title: "Tea Break After a 10 km Mountain Hike",
     place: "Hilton Winter Fall, Ontario",
     month: "December 2026",
-    cats: ["Cook"],
+    cats: ["Hike", "Cook"],
     about: "Ten kilometres of trail, then a pot of hot tea poured beside the falls while the woods go quiet for winter.",
     thumb: "assets/thumb_teabreak.jpg"
   },
@@ -64,6 +67,46 @@ window.VIDEOS = [
     cats: ["Explore"],
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
+  },
+  {
+    youtube: "https://youtube.com/shorts/OWblfcF6e_4",
+    title: "Was It Worth 12 km? Hot Tea at a Waterfall",
+    place: "Britton Tract to Hilton Falls, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike", "Cook"],
+    about: "The short version: a 12 km winter hike and hot tea beside Hilton Falls."
+  },
+  {
+    youtube: "https://youtube.com/shorts/qY7IfK8rcao",
+    title: "Look Twice! Crystal Water at Hilton Falls",
+    place: "Hilton Falls, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "The short version: crystal-clear water at Hilton Falls."
+  },
+  {
+    youtube: "https://youtube.com/shorts/kfNRFJRkYpU",
+    title: "Tea Where Hilton Winter Fall Meets the Reservoir",
+    place: "Hilton Winter Fall, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike", "Cook"],
+    about: "The short version: hot tea poured where the winter fall meets the reservoir."
+  },
+  {
+    youtube: "https://youtube.com/shorts/-k1WkXnSdnQ",
+    title: "It Rained All Morning, Then This",
+    place: "Hilton Falls, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "The short version: sunrise breaking through after a rainy morning at Hilton Falls."
+  },
+  {
+    youtube: "https://youtube.com/shorts/474THo4guBQ",
+    title: "Salmon Everywhere Below the Dam",
+    place: "Port Hope, Ontario",
+    month: "YouTube Short",
+    cats: ["Explore"],
+    about: "The short version: the shallows below the dam packed with salmon heading upstream."
   },
   {
     youtube: "https://youtube.com/shorts/puQ7pSSnv8I",
@@ -88,13 +131,5 @@ window.VIDEOS = [
     month: "YouTube Short",
     cats: ["Explore"],
     about: "Grey skies, calm water, clear head."
-  },
-  {
-    youtube: "https://youtube.com/shorts/qY7IfK8rcao",
-    title: "Look Twice! Crystal Water at Hilton Falls",
-    place: "Hilton Falls, Ontario",
-    month: "YouTube Short",
-    cats: ["Hike"],
-    about: "The short version: crystal-clear water at Hilton Falls."
   }
 ];
