@@ -18,12 +18,20 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/rAm4clnKrf0",
+    title: "First Snow of the Season at 2 Waterfalls ❄️ | Dundas Valley Winter Hike",
+    place: "Dundas Valley, Hamilton, Ontario",
+    month: "December 2026",
+    cats: ["Hike", "Cook"],
+    about: "The full first-snow hike: 10.9 km with five friends past the 1855 Hermitage ruins, Canterbury Falls and Sherman Falls, hot chai beside the falls, two new furry friends and the old railway at the Trail Centre."
+  },
+  {
     youtube: "https://youtu.be/rq7Vk2evCrE",
     title: "First Snow of the Season at Dundas Valley ❄️ Tea Break at Sherman Falls",
     place: "Dundas Valley, Hamilton, Ontario",
     month: "December 2026",
     cats: ["Hike", "Cook"],
-    about: "Five hikers, 10.9 km and the season's first snowfall in Dundas Valley, with a tea break at Sherman Falls. The detailed hike video is coming soon."
+    about: "Five hikers, 10.9 km and the season's first snowfall in Dundas Valley, with a tea break at Sherman Falls. Watch the full hike video too."
   },
   {
     youtube: "https://youtu.be/bxZ-76cSReg",
