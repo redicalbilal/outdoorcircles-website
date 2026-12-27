@@ -17,6 +17,96 @@
 
 window.PHOTOS = [
   {
+    title: "Lone Tree by the Tracks",
+    live: "2026-12-31T18:00:00-05:00",
+    date: "December 31, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Trail Centre, Hamilton, Ontario",
+    caption: "One tree, a snowy field and the old tracks: a calm way to close out the year 🌳❄️ Thank you for walking with us in 2026. Happy New Year from Outdoor Circles! 🎉 Where will you hike first in 2027? 👇",
+    image: "photos/LoneTreeByTheTracks_4x5.jpg"
+  },
+  {
+    title: "Below Sherman Falls",
+    live: "2026-12-31T08:00:00-05:00",
+    date: "December 31, 2026",
+    cat: "Hike",
+    place: "Sherman Falls, Dundas Valley, Ancaster (Hamilton), Ontario",
+    caption: "The creek below Sherman Falls on the last morning of the year 💧❄️ Snowy boulders, mossy cliffs and the falls in the corner. What was your best hike of the year? 👇",
+    image: "photos/BelowShermanFalls_4x5.jpg"
+  },
+  {
+    title: "Dark Creek, Snowy Logs",
+    live: "2026-12-30T18:00:00-05:00",
+    date: "December 30, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "A dark, still creek with snow-covered logs 🌊❄️ That quiet only the first snow brings. Do you like winter hikes? 👇",
+    image: "photos/DarkCreekSnowyLogs_4x5.jpg"
+  },
+  {
+    title: "The Trail Centre Station",
+    live: "2026-12-30T08:00:00-05:00",
+    date: "December 30, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Trail Centre, Hamilton, Ontario",
+    caption: "The old-style station at the Dundas Valley Trail Centre with snow on the roof 🚉❄️ The perfect start (and finish) for a winter loop. Where do you start your favourite hike? 👇",
+    image: "photos/TheTrailCentreStation_4x5.jpg"
+  },
+  {
+    title: "Tall Pines, First Snow",
+    live: "2026-12-29T18:00:00-05:00",
+    date: "December 29, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "Tall pines lining the trail on a snowy afternoon 🌲❄️ The kind of trail you never want to end. Tag your hiking crew 👇",
+    image: "photos/TallPinesFirstSnow_4x5.jpg"
+  },
+  {
+    title: "Canterbury Falls Through the Trees",
+    live: "2026-12-29T08:00:00-05:00",
+    date: "December 29, 2026",
+    cat: "Hike",
+    place: "Canterbury Falls, Dundas Valley, Ancaster (Hamilton), Ontario",
+    caption: "Canterbury Falls peeking through the trees after the first snow 💧❄️ A small falls with a big view from the footbridge. Which Hamilton waterfall is your favourite? 👇",
+    image: "photos/CanterburyFallsThroughTheTrees_4x5.jpg"
+  },
+  {
+    title: "A Bench in Fresh Snow",
+    live: "2026-12-28T18:00:00-05:00",
+    date: "December 28, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "A quiet bench by the creek, waiting in the fresh snow ❄️🪵 Sometimes the best part of a hike is the pause. Who would you sit here with? 👇",
+    image: "photos/ABenchInFreshSnow_4x5.jpg"
+  },
+  {
+    title: "Hermitage Ruins in the Snow",
+    live: "2026-12-28T08:00:00-05:00",
+    date: "December 28, 2026",
+    cat: "Hike",
+    place: "The Hermitage ruins, Dundas Valley, Ancaster (Hamilton), Ontario",
+    caption: "The old Hermitage ruins under a light snow 🏚️❄️ Stone walls, empty windows and a lot of history in the middle of the forest. Have you explored these ruins? 👇",
+    image: "photos/HermitageRuinsInTheSnow_4x5.jpg"
+  },
+  {
+    title: "Snow on the Boardwalk",
+    live: "2026-12-27T18:00:00-05:00",
+    date: "December 27, 2026",
+    cat: "Hike",
+    place: "Dundas Valley Conservation Area, Hamilton, Ontario",
+    caption: "A dusting of snow on the boardwalk over the creek ❄️🌲 Quiet trail, cold air, happy legs. Boardwalk or dirt trail, which do you prefer? 👇",
+    image: "photos/SnowOnTheBoardwalk_4x5.jpg"
+  },
+  {
+    title: "Sherman Falls in First Snow",
+    live: "2026-12-27T08:00:00-05:00",
+    date: "December 27, 2026",
+    cat: "Hike",
+    place: "Sherman Falls, Dundas Valley, Ancaster (Hamilton), Ontario",
+    caption: "Sherman Falls dressed in the first snow of the season ❄️💧 Snow on every ledge and the water still roaring. Have you seen this one in winter? 👇",
+    image: "photos/ShermanFallsInFirstSnow_4x5.jpg"
+  },
+  {
     title: "Moss and Long Shadows",
     live: "2026-12-26T08:00:00-05:00",
     date: "December 26, 2026",
