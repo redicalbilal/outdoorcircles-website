@@ -17,4 +17,6 @@ Or just send the YouTube link to Claude in the OutdoorCircles project and it wil
 2. Open `photos.js`, copy one photo block, paste it at the top of the list, and change the title, live time, date, category, place, caption and image path.
 3. Commit. The photo stays hidden on the site until its `live` time (Toronto time), so scheduled posts can be added ahead of time.
 
+The big picture at the top of the front page is always the newest live photo in `photos.js`, so it changes by itself at each post. If the wide crop on a computer cuts off the subject, add `focus: "30%"` (0% top, 100% bottom) to that photo's block.
+
 Social icons: Simple Icons (CC0).
