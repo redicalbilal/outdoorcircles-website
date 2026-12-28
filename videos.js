@@ -69,6 +69,14 @@ window.VIDEOS = [
     thumb: "assets/thumb_salmonrun.jpg"
   },
   {
+    youtube: "https://youtube.com/shorts/jfiK36ZwTso",
+    title: "Webster's Falls: Just Listen",
+    place: "Webster's Falls, Hamilton, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "Sound on: one minute with a 22-metre waterfall that is very bad at whispering, from our Boxing Day hike."
+  },
+  {
     youtube: "https://youtube.com/shorts/OWblfcF6e_4",
     title: "Was It Worth 12 km? Hot Tea at a Waterfall",
     place: "Britton Tract to Hilton Falls, Ontario",
