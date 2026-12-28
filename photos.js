@@ -13,6 +13,10 @@
 //  website until that moment, so scheduled posts can be added early.
 //  "cat" is one of: "Hike", "Camp", "Cook", "Explore"
 //  Newest goes first.
+//
+//  The newest live photo is also the big picture at the top of the front page.
+//  Computers show only a wide strip of a tall photo. "focus" (optional) picks
+//  which strip: "0%" is the top, "100%" the bottom, and "40%" is used without it.
 // =====================================================================
 
 window.PHOTOS = [
@@ -50,7 +54,8 @@ window.PHOTOS = [
     cat: "Hike",
     place: "Dundas Valley Trail Centre, Hamilton, Ontario",
     caption: "The old-style station at the Dundas Valley Trail Centre with snow on the roof 🚉❄️ The perfect start (and finish) for a winter loop. Where do you start your favourite hike? 👇",
-    image: "photos/TheTrailCentreStation_4x5.jpg"
+    image: "photos/TheTrailCentreStation_4x5.jpg",
+    focus: "72%"
   },
   {
     title: "Tall Pines, First Snow",
@@ -68,7 +73,8 @@ window.PHOTOS = [
     cat: "Hike",
     place: "Canterbury Falls, Dundas Valley, Ancaster (Hamilton), Ontario",
     caption: "Canterbury Falls peeking through the trees after the first snow 💧❄️ A small falls with a big view from the footbridge. Which Hamilton waterfall is your favourite? 👇",
-    image: "photos/CanterburyFallsThroughTheTrees_4x5.jpg"
+    image: "photos/CanterburyFallsThroughTheTrees_4x5.jpg",
+    focus: "46%"
   },
   {
     title: "A Bench in Fresh Snow",
@@ -77,7 +83,8 @@ window.PHOTOS = [
     cat: "Hike",
     place: "Dundas Valley Conservation Area, Hamilton, Ontario",
     caption: "A quiet bench by the creek, waiting in the fresh snow ❄️🪵 Sometimes the best part of a hike is the pause. Who would you sit here with? 👇",
-    image: "photos/ABenchInFreshSnow_4x5.jpg"
+    image: "photos/ABenchInFreshSnow_4x5.jpg",
+    focus: "62%"
   },
   {
     title: "Hermitage Ruins in the Snow",
