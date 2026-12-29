@@ -24,6 +24,15 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/kD1g_ou4yhE",
+    live: "2026-12-29T16:00:00-05:00",
+    title: "Webster's Falls, Christie Lake & Tew's Falls: 17 km Boxing Day Hike 🎁 Hamilton, Canada",
+    place: "Webster's Falls, Christie Lake and Tew's Falls, Hamilton, Ontario",
+    month: "December 2026",
+    cats: ["Hike"],
+    about: "Everyone else went shopping on Boxing Day. We went hiking: 17 km, 2 waterfalls, 1 lake and 1 chai."
+  },
+  {
     youtube: "https://youtu.be/VTSsfvROvhA",
     live: "2026-12-28T18:59:00-05:00",
     title: "First Snow of the Season at 2 Waterfalls ❄️ | Dundas Valley Winter Hike",
@@ -88,6 +97,15 @@ window.VIDEOS = [
     cats: ["Explore"],
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
+  },
+  {
+    youtube: "https://youtube.com/shorts/f3sFvVbywmQ",
+    live: "2026-12-29T16:00:00-05:00",
+    title: "17 km Boxing Day Hike: 2 Waterfalls, 1 Lake, 1 Chai 🎁 Hamilton, Canada",
+    place: "Webster's Falls, Christie Lake and Tew's Falls, Hamilton, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "Our 17 km Boxing Day hike in under three minutes: 2 waterfalls, 1 lake and 1 chai."
   },
   {
     youtube: "https://youtube.com/shorts/jfiK36ZwTso",
