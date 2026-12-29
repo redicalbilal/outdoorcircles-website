@@ -5,8 +5,10 @@ The Outdoor Circles website, hosted free on GitHub Pages.
 ## Posting a new video
 1. Upload the video to YouTube.
 2. Open `videos.js` here on GitHub and click the pencil (Edit) icon.
-3. Copy one video block, paste it at the top of the list, and change the link, title, place, month, type and the line about it.
+3. Copy one video block, paste it at the top of the list, and change the link, live time, title, place, month, categories and the line about it.
 4. Click **Commit changes**. The site updates in a minute or two.
+
+"Latest video" on the front page is always the video or Short with the newest `live` time that has already passed. A video with a future `live` time (Toronto time) stays hidden until then.
 
 Add the Short too, as its own block. Use the same categories ("cats") as the video's YouTube playlists; see CLAUDE.md.
 
