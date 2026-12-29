@@ -296,7 +296,12 @@ if(p){const r=document.documentElement.style;
 <script src="videos.js"></script>
 <script>
 {
-const V=(window.VIDEOS||[]).filter(v=>v&&v.title);
+// Newest first by "live" time; future ones stay hidden. A block without a valid
+// "live" takes the time of the block below it, so it still sorts just above that one.
+let below=0;
+const V=(window.VIDEOS||[]).filter(v=>v&&v.title)
+ .reduceRight((a,v)=>{below=Date.parse(v.live)||below;a.unshift([v,below]);return a},[])
+ .filter(([,t])=>t<=Date.now()).sort((a,b)=>b[1]-a[1]).map(([v])=>v);
 const CHANNEL="https://www.youtube.com/@outdoorcircles/videos";
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ytId=u=>{const m=String(u||'').match(/(?:youtu\.be\/|v=|shorts\/|embed\/|live\/)([\w-]{11})/);return m?m[1]:''};

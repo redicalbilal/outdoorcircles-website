@@ -21,4 +21,8 @@ For every new upload:
 1. In YouTube Studio, add the full video **and** its Short to the matching playlist(s).
 2. Add both to `videos.js` as separate blocks with the same `cats`.
    Full videos go at the top; Shorts go at the top of the Shorts group (`month: "YouTube Short"`).
+   Every block needs `live`: the time it goes public on YouTube, in Toronto time. The front page's
+   "Latest video" and the list order come from `live`, and a future `live` keeps the video hidden until then.
+   Give a full video and its Short the same `live` so the full video is the "Latest video".
+   If a video is taken down and uploaded again, put it back here with the new link.
 3. Check that every video on the channel (Videos and Shorts tabs) appears in `videos.js` and in a playlist.

@@ -5,8 +5,14 @@
 //  To add a video:
 //    1. Upload it to YouTube as usual.
 //    2. Copy one block below (from {  to  },) and paste it at the TOP.
-//    3. Change the link, title, place, month and a line about it.
-//  The first video in the list shows as "Latest video" on the home page.
+//    3. Change the link, live time, title, place, month and a line about it.
+//
+//  "live" is when the video goes public on YouTube, Toronto time
+//  (-05:00 in winter, -04:00 in summer). The site sorts by it: the newest live
+//  video or Short shows as "Latest video" on the home page and first in the list.
+//  A video with a future "live" time stays hidden until then.
+//  Give a full video and its Short the same time; the full video, listed first,
+//  is then the one shown as "Latest video".
 //
 //  "cats" lists the menus the video shows under: "Hike", "Camp", "Cook", "Explore"
 //  A video can be in more than one, for example cats: ["Hike", "Cook"]
@@ -18,15 +24,26 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/VTSsfvROvhA",
+    live: "2026-12-28T18:59:00-05:00",
+    title: "First Snow of the Season at 2 Waterfalls ❄️ | Dundas Valley Winter Hike",
+    place: "Dundas Valley, Hamilton, Ontario",
+    month: "December 2026",
+    cats: ["Hike", "Cook"],
+    about: "The full first-snow hike: 10.9 km with five friends past the 1855 Hermitage ruins, Canterbury Falls and Sherman Falls, hot chai beside the falls, two new furry friends and the old railway at the Trail Centre."
+  },
+  {
     youtube: "https://youtu.be/rq7Vk2evCrE",
+    live: "2026-12-19T19:12:00-05:00",
     title: "First Snow of the Season at Dundas Valley ❄️ Tea Break at Sherman Falls",
     place: "Dundas Valley, Hamilton, Ontario",
     month: "December 2026",
     cats: ["Hike", "Cook"],
-    about: "Five hikers, 10.9 km and the season's first snowfall in Dundas Valley, with a tea break at Sherman Falls. The detailed hike video is coming soon."
+    about: "Five hikers, 10.9 km and the season's first snowfall in Dundas Valley, with a tea break at Sherman Falls. Watch the full hike video too."
   },
   {
     youtube: "https://youtu.be/bxZ-76cSReg",
+    live: "2026-12-18T21:24:00-05:00",
     title: "Was It Worth 12 km? Hot Tea at a Waterfall",
     place: "Britton Tract to Hilton Falls, Ontario",
     month: "December 2026",
@@ -35,6 +52,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtu.be/ukMTsxDlDWw",
+    live: "2026-12-15T07:50:00-05:00",
     title: "Look Twice! Crystal Water at Hilton Falls",
     place: "Hilton Falls, Ontario",
     month: "December 2026",
@@ -43,6 +61,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtu.be/KSziGl7H8a8",
+    live: "2026-12-08T23:01:00-05:00",
     title: "Tea Break After a 10 km Mountain Hike",
     place: "Hilton Winter Fall, Ontario",
     month: "December 2026",
@@ -52,6 +71,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtu.be/Njm3fGXS8rE",
+    live: "2026-12-07T18:00:00-05:00",
     title: "Sunrise After the Rain",
     place: "Hilton Falls, Ontario",
     month: "December 2026",
@@ -61,6 +81,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtu.be/U58R5Os_nls",
+    live: "2026-12-04T19:19:00-05:00",
     title: "Salmon Run at the Dam",
     place: "Ontario",
     month: "December 2026",
@@ -70,6 +91,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/jfiK36ZwTso",
+    live: "2026-12-28T09:00:00-05:00",
     title: "Webster's Falls: Just Listen",
     place: "Webster's Falls, Hamilton, Ontario",
     month: "YouTube Short",
@@ -78,6 +100,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/OWblfcF6e_4",
+    live: "2026-12-19T08:00:00-05:00",
     title: "Was It Worth 12 km? Hot Tea at a Waterfall",
     place: "Britton Tract to Hilton Falls, Ontario",
     month: "YouTube Short",
@@ -86,6 +109,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/qY7IfK8rcao",
+    live: "2026-12-15T07:50:00-05:00",
     title: "Look Twice! Crystal Water at Hilton Falls",
     place: "Hilton Falls, Ontario",
     month: "YouTube Short",
@@ -94,6 +118,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/kfNRFJRkYpU",
+    live: "2026-12-08T23:02:00-05:00",
     title: "Tea Where Hilton Winter Fall Meets the Reservoir",
     place: "Hilton Winter Fall, Ontario",
     month: "YouTube Short",
@@ -102,6 +127,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/-k1WkXnSdnQ",
+    live: "2026-12-07T18:00:00-05:00",
     title: "It Rained All Morning, Then This",
     place: "Hilton Falls, Ontario",
     month: "YouTube Short",
@@ -110,6 +136,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/474THo4guBQ",
+    live: "2026-12-04T19:22:00-05:00",
     title: "Salmon Everywhere Below the Dam",
     place: "Port Hope, Ontario",
     month: "YouTube Short",
@@ -118,6 +145,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/puQ7pSSnv8I",
+    live: "2026-11-29T15:38:00-05:00",
     title: "Hiking on a Rainy Morning",
     place: "Ontario",
     month: "YouTube Short",
@@ -126,6 +154,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/RkC1w-6ZqVU",
+    live: "2026-11-29T20:32:00-05:00",
     title: "Fall Leaves on the Trail",
     place: "Ontario",
     month: "November 29, 2026",
@@ -134,6 +163,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/pINi0UeXXmA",
+    live: "2026-12-01T19:04:00-05:00",
     title: "Area 8 Lake at Kelso",
     place: "Kelso Conservation Area, Milton",
     month: "YouTube Short",
