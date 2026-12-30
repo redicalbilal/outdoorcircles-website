@@ -99,6 +99,15 @@ window.VIDEOS = [
     thumb: "assets/thumb_salmonrun.jpg"
   },
   {
+    youtube: "https://youtube.com/shorts/MKvsSrXMvLE",
+    live: "2026-12-30T16:00:00-05:00",
+    title: "We Walked 14 km to Tew's Falls 💧 Hamilton's Tallest Waterfall",
+    place: "Tew's Falls, Hamilton, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "We could have driven. We walked 14 km instead: where the water comes from, how the 41-metre falls were born, and a cup of tea."
+  },
+  {
     youtube: "https://youtube.com/shorts/f3sFvVbywmQ",
     live: "2026-12-29T16:00:00-05:00",
     title: "17 km Boxing Day Hike: 2 Waterfalls, 1 Lake, 1 Chai 🎁 Hamilton, Canada",
