@@ -21,6 +21,26 @@
 
 window.PHOTOS = [
   {
+    title: "Niagara Falls, Sun over the Horseshoe",
+    live: "2026-12-30T08:21:00-05:00",
+    date: "December 30, 2026",
+    cat: "Explore",
+    place: "Horseshoe Falls, Niagara Falls, Ontario",
+    caption: "Niagara Falls, day and night ☀️🌙 Golden sun over the Horseshoe Falls and the mist rising from the river. Have you seen the falls in winter? 👇",
+    image: "photos/Niagara_SunOverHorseshoe_4x5.jpg",
+    focus: "45%"
+  },
+  {
+    title: "Niagara Falls, Lit Up at Night",
+    live: "2026-12-30T08:20:00-05:00",
+    date: "December 30, 2026",
+    cat: "Explore",
+    place: "Horseshoe Falls, Niagara Falls, Ontario",
+    caption: "The Horseshoe Falls lit up in red and white last night 🌙❤️🤍 Same view, a few hours apart.",
+    image: "photos/Niagara_NightLights_4x5.jpg",
+    focus: "55%"
+  },
+  {
     title: "Lone Tree by the Tracks",
     live: "2026-12-31T18:00:00-05:00",
     date: "December 31, 2026",
