@@ -24,6 +24,15 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/RiFMsjFDXFc",
+    live: "2026-12-31T09:00:00-05:00",
+    title: "Toronto's Winter Village 🎄 Lights, Food and Nearly 200 Years of History | Distillery District",
+    place: "Distillery District, Toronto, Ontario",
+    month: "December 2026",
+    cats: ["Explore"],
+    about: "Lights, live music, wooden cabins and nearly 200 years of history in Toronto's Distillery District. On until January 3, 2027. Map: Esri, Maxar, Earthstar Geographics, © OpenStreetMap contributors."
+  },
+  {
     youtube: "https://youtu.be/kD1g_ou4yhE",
     live: "2026-12-29T16:00:00-05:00",
     title: "Webster's Falls, Christie Lake & Tew's Falls: 17 km Boxing Day Hike 🎁 Hamilton, Canada",
