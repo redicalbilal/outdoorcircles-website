@@ -21,6 +21,96 @@
 
 window.PHOTOS = [
   {
+    title: "Horseshoe Falls, Pink & Blue",
+    live: "2027-01-02T02:00:00-05:00",
+    date: "January 2, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "The same falls, two colours, one evening 💗💙 Pink and white at 5:25 PM, deep blue before midnight. Which colour is your favourite? 👇",
+    image: "photos/Niagara_Compare_09_Hotel-View-Pink-and-Blue.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Horseshoe Falls, In the Mist & at the Brink",
+    live: "2027-01-01T22:00:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Two minutes, two views 💦 The Horseshoe Falls inside the mist cloud, and right at the brink where the water drops. Would you stand this close? 👇",
+    image: "photos/Niagara_Compare_08_Mist-and-Brink.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Niagara Hotel View, Night & Sunrise",
+    live: "2027-01-01T18:00:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Same window, about 8 hours apart 🏨 The Horseshoe Falls glowing red at night, then the sun coming up over the river.",
+    image: "photos/Niagara_Compare_07_Hotel-View-Night-and-Sunrise.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Niagara Falls, An Hour Apart",
+    live: "2027-01-01T14:00:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Same falls, an hour apart ☀️💧 Golden sunrise at 8:10, then white mist and blue sky by 9:03. Which morning do you pick? 👇",
+    image: "photos/Niagara_Compare_06_An-Hour-Apart.jpg",
+    focus: "50%"
+  },
+  {
+    title: "American Falls, Day & Night",
+    live: "2027-01-01T10:00:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "The American Falls, day and night 🇺🇸🌊 Turquoise water by day, red, white and blue after dark, seen from the Canadian side.",
+    image: "photos/Niagara_Compare_05_American-Falls-Day-and-Night.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Horseshoe Falls Gorge, Day & Night",
+    live: "2027-01-01T06:00:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Same spot on the gorge wall, day and night 🌊🌈 Blue water at noon, rainbow lights after dark. Which one wins? 👇",
+    image: "photos/Niagara_Compare_04_Gorge-Day-and-Night.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Fireworks over the American Falls",
+    live: "2027-01-01T02:00:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Happy New Year from OutdoorCircles! 🎆 Fireworks over the American Falls, white then red, from our Niagara trip this week. May 2027 bring you more trails, more tea outdoors and more nights like this. Where should we explore first this year? 👇",
+    image: "photos/Niagara_Compare_03_Fireworks-4-Minutes-Apart.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Niagara Falls, Evening Lights & Sunrise",
+    live: "2026-12-31T22:00:00-05:00",
+    date: "December 31, 2026",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Same view, about 15 hours apart ❤️🤍🌅 The Horseshoe Falls lit up red and white in the evening, then gold at sunrise the next morning. Happy New Year's Eve! Which do you pick? 👇",
+    image: "photos/Niagara_Compare_02_Evening-Lights-and-Sunrise.jpg",
+    focus: "50%"
+  },
+  {
+    title: "Niagara Falls, 22 Seconds Apart",
+    live: "2026-12-31T18:00:00-05:00",
+    date: "December 31, 2026",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Same spot, 22 seconds apart ⏱️ First the mist swallowed the sun, then the sun broke through over the Horseshoe Falls. Which one do you like more, top or bottom? 👇",
+    image: "photos/Niagara_Compare_01_22-Seconds-Apart.jpg",
+    focus: "50%"
+  },
+  {
     title: "Niagara Falls, Sun over the Horseshoe",
     live: "2026-12-30T08:21:00-05:00",
     date: "December 30, 2026",
@@ -42,11 +132,11 @@ window.PHOTOS = [
   },
   {
     title: "Lone Tree by the Tracks",
-    live: "2026-12-31T18:00:00-05:00",
-    date: "December 31, 2026",
+    live: "2027-01-02T08:00:00-05:00",
+    date: "January 2, 2027",
     cat: "Hike",
     place: "Dundas Valley Trail Centre, Hamilton, Ontario",
-    caption: "One tree, a snowy field and the old tracks: a calm way to close out the year 🌳❄️ Thank you for walking with us in 2026. Happy New Year from Outdoor Circles! 🎉 Where will you hike first in 2027? 👇",
+    caption: "One tree, a snowy field and the old tracks: a calm start to the first weekend of 2027 🌳❄️ Where will you hike first this year? 👇",
     image: "photos/LoneTreeByTheTracks_4x5.jpg"
   },
   {
