@@ -24,13 +24,13 @@
 
 window.VIDEOS = [
   {
-    youtube: "https://youtu.be/RiFMsjFDXFc",
+    youtube: "https://youtu.be/aegddx7FpF0",
     live: "2026-12-31T09:00:00-05:00",
     title: "Toronto's Winter Village 🎄 Lights, Food and Nearly 200 Years of History | Distillery District",
     place: "Distillery District, Toronto, Ontario",
     month: "December 2026",
     cats: ["Explore"],
-    about: "Lights, live music, wooden cabins and nearly 200 years of history in Toronto's Distillery District. On until January 3, 2027. Map: Esri, Maxar, Earthstar Geographics, © OpenStreetMap contributors."
+    about: "Lights, live music, wooden cabins and nearly 200 years of history in Toronto's Distillery District. On until January 3, 2027."
   },
   {
     youtube: "https://youtu.be/kD1g_ou4yhE",
