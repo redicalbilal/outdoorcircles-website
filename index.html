@@ -61,16 +61,17 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--fores
 /* hero: the picture changes with every daily photo, so the shade behind the text must work on bright snow too */
 .hero{--shade:linear-gradient(90deg,rgba(9,22,15,.5) 0%,rgba(9,22,15,.38) 40%,transparent 68%),linear-gradient(180deg,transparent 0%,rgba(9,22,15,.12) 40%,rgba(9,22,15,.88) 100%);position:relative;min-height:min(86vh,760px);display:grid;align-items:end;color:var(--cream);
  background:var(--shade),var(--hero-img,url(assets/hero.jpg)) center var(--hero-y,40%)/cover var(--forest)}
-.hero .wrap{width:100%;padding:0 max(5vw,16px) clamp(40px,7vw,84px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.hero .wrap{width:100%;padding:0 max(5vw,16px) clamp(40px,7vw,84px);display:grid;grid-template-columns:minmax(0,1fr)}
 .hero h1{font-size:clamp(36px,5.6vw,64px);font-weight:800;max-width:15ch}
 .hero h1,.hero p{text-shadow:0 1px 14px rgba(9,22,15,.65)}
 .hero p{font-size:clamp(16px,1.6vw,19px);max-width:52ch;margin:18px 0 26px;color:#efe7d3}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.badge{width:clamp(130px,16vw,210px);border-radius:50%;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+/* small, in the extreme upper right corner of the picture, same share of the width as in the videos (94px of 1920px) */
+.badge{position:absolute;top:10px;right:10px;width:clamp(56px,4.9vw,94px);border-radius:50%;box-shadow:0 4px 16px rgba(0,0,0,.45)}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 .tags span{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:6px 14px;border-radius:999px;background:rgba(16,38,28,.7)}
 .tags span::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--orange)}
-@media(max-width:640px){.hero{--shade:linear-gradient(180deg,rgba(9,22,15,.05) 0%,rgba(9,22,15,.2) 28%,rgba(9,22,15,.66) 46%,rgba(9,22,15,.92) 100%)}.hero .wrap{grid-template-columns:1fr}.badge{display:none}}
+@media(max-width:640px){.hero{--shade:linear-gradient(180deg,rgba(9,22,15,.05) 0%,rgba(9,22,15,.2) 28%,rgba(9,22,15,.66) 46%,rgba(9,22,15,.92) 100%)}.badge{display:none}}
 
 /* latest */
 .latest{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:center;margin-top:28px}
