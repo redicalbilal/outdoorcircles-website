@@ -24,6 +24,15 @@
 
 window.VIDEOS = [
   {
+    youtube: "https://youtu.be/NbGHdlydOt0",
+    live: "2027-01-01T11:00:00-05:00",
+    title: "Area 8 Lake, Milton: visitor guide",
+    place: "Area 8 Lake, Milton, Ontario",
+    month: "January 2027",
+    cats: ["Hike"],
+    about: "Green water, easy trails, a lookout and tea on the dock in Milton, Ontario. The park is closed in winter, and opens again in the new season."
+  },
+  {
     youtube: "https://youtu.be/aegddx7FpF0",
     live: "2026-12-31T09:00:00-05:00",
     title: "Toronto's Winter Village 🎄 Lights, Food and Nearly 200 Years of History | Distillery District",
@@ -106,6 +115,15 @@ window.VIDEOS = [
     cats: ["Explore"],
     about: "Every autumn the salmon come home. The shallows below the spillway were packed with fish pushing upstream to spawn.",
     thumb: "assets/thumb_salmonrun.jpg"
+  },
+  {
+    youtube: "https://youtube.com/shorts/PFHGFDbgUhM",
+    live: "2027-01-01T11:00:00-05:00",
+    title: "Area 8 Lake, Milton: Green Water and Easy Trails 💚 Visitor Guide",
+    place: "Area 8 Lake, Milton, Ontario",
+    month: "YouTube Short",
+    cats: ["Hike"],
+    about: "The short version: green water, easy trails, a lookout and tea on the dock at Area 8 Lake."
   },
   {
     youtube: "https://youtube.com/shorts/MKvsSrXMvLE",
