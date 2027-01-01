@@ -21,6 +21,16 @@
 
 window.PHOTOS = [
   {
+    title: "Happy New Year 2027",
+    live: "2026-12-31T23:45:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Happy New Year from OutdoorCircles! 🎆 Thank you for every hike, every cup of tea and every kind comment. In 2027, let's live a life with nature. 🌿 Where should we go first? 👇",
+    image: "photos/HappyNewYear2027_4x5.jpg",
+    focus: "25%"
+  },
+  {
     title: "Horseshoe Falls, Pink & Blue",
     live: "2027-01-02T02:00:00-05:00",
     date: "January 2, 2027",
@@ -78,16 +88,6 @@ window.PHOTOS = [
     place: "Niagara Falls, Ontario",
     caption: "Same spot on the gorge wall, day and night 🌊🌈 Blue water at noon, rainbow lights after dark. Which one wins? 👇",
     image: "photos/Niagara_Compare_04_Gorge-Day-and-Night.jpg",
-    focus: "50%"
-  },
-  {
-    title: "Fireworks over the American Falls",
-    live: "2027-01-01T02:00:00-05:00",
-    date: "January 1, 2027",
-    cat: "Explore",
-    place: "Niagara Falls, Ontario",
-    caption: "Happy New Year from OutdoorCircles! 🎆 Fireworks over the American Falls, white then red, from our Niagara trip this week. May 2027 bring you more trails, more tea outdoors and more nights like this. Where should we explore first this year? 👇",
-    image: "photos/Niagara_Compare_03_Fireworks-4-Minutes-Apart.jpg",
     focus: "50%"
   },
   {
