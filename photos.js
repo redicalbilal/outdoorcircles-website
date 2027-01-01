@@ -21,6 +21,16 @@
 
 window.PHOTOS = [
   {
+    title: "Happy New Year 2027",
+    live: "2026-12-31T23:45:00-05:00",
+    date: "January 1, 2027",
+    cat: "Explore",
+    place: "Niagara Falls, Ontario",
+    caption: "Happy New Year from OutdoorCircles! 🎆 Thank you for every hike, every cup of tea and every kind comment. In 2027, let's live a life with nature. 🌿 Where should we go first? 👇",
+    image: "photos/HappyNewYear2027_4x5.jpg",
+    focus: "25%"
+  },
+  {
     title: "Horseshoe Falls, Pink & Blue",
     live: "2027-01-02T02:00:00-05:00",
     date: "January 2, 2027",
