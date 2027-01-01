@@ -25,7 +25,7 @@
 window.VIDEOS = [
   {
     youtube: "https://youtu.be/NbGHdlydOt0",
-    live: "2027-01-01T11:00:00-05:00",
+    live: "2027-01-01T09:00:00-05:00",
     title: "Area 8 Lake, Milton: visitor guide",
     place: "Area 8 Lake, Milton, Ontario",
     month: "January 2027",
@@ -118,7 +118,7 @@ window.VIDEOS = [
   },
   {
     youtube: "https://youtube.com/shorts/PFHGFDbgUhM",
-    live: "2027-01-01T11:00:00-05:00",
+    live: "2027-01-01T09:00:00-05:00",
     title: "Area 8 Lake, Milton: Green Water and Easy Trails 💚 Visitor Guide",
     place: "Area 8 Lake, Milton, Ontario",
     month: "YouTube Short",
