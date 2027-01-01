@@ -91,16 +91,6 @@ window.PHOTOS = [
     focus: "50%"
   },
   {
-    title: "Fireworks over the American Falls",
-    live: "2027-01-01T02:00:00-05:00",
-    date: "January 1, 2027",
-    cat: "Explore",
-    place: "Niagara Falls, Ontario",
-    caption: "Happy New Year from OutdoorCircles! 🎆 Fireworks over the American Falls, white then red, from our Niagara trip this week. May 2027 bring you more trails, more tea outdoors and more nights like this. Where should we explore first this year? 👇",
-    image: "photos/Niagara_Compare_03_Fireworks-4-Minutes-Apart.jpg",
-    focus: "50%"
-  },
-  {
     title: "Niagara Falls, Evening Lights & Sunrise",
     live: "2026-12-31T22:00:00-05:00",
     date: "December 31, 2026",
